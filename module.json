@@ -1,0 +1,68 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/domain.csv",
+      "rows_written": 29,
+      "semantic_type": "domain",
+      "sha256": "2eda1108bc76d81200572d66ebe592eb4c4023e7cda54c9851c5c8ee4bdd76ba",
+      "source_file": "artefacts/smcubes_artefacts/domain.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/framework.csv",
+      "rows_written": 1,
+      "semantic_type": "framework",
+      "sha256": "4a89ac2af0a67f2bcffca6bef1691a50b612354b932549ade780198e30a78276",
+      "source_file": "artefacts/smcubes_artefacts/framework.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/maintenance_agency.csv",
+      "rows_written": 1,
+      "semantic_type": "maintenance_agency",
+      "sha256": "185ae5d293c2617523d10229b1ff6753bf8a89231ed077d3d279f62627246014",
+      "source_file": "artefacts/smcubes_artefacts/maintenance_agency.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/member.csv",
+      "rows_written": 88,
+      "semantic_type": "member",
+      "sha256": "314d0d5433d7429c14a369b8ef8cf7c2031ad85bbc32dfadc5ec865a2c8dc1a9",
+      "source_file": "artefacts/smcubes_artefacts/member.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/variable.csv",
+      "rows_written": 68,
+      "semantic_type": "variable",
+      "sha256": "220cd2896227b243d7ea21daf097c1544b7d8acb353c5649054de20b1af4762c",
+      "source_file": "artefacts/smcubes_artefacts/variable.csv"
+    }
+  ],
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.reference-definitions.shared",
+      "freebird.non-reference-definitions.finrep"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.non-reference-definitions.finrep": "v1.3.0",
+    "freebird.reference-definitions.shared": "v1.3.0"
+  },
+  "description": "C 07.00.a variables, members, domains, the COREP_REF framework and the C07 input-extension agency.",
+  "module_id": "freebird.reference-definitions.c07",
+  "module_type": "reference_definitions",
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-definitions.c07"
+  },
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0"
+}

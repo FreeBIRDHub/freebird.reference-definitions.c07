@@ -1,0 +1,36 @@
+{
+  "changes": [
+    "Published as v0.9.7: new C 07.00.a module selected from https://github.com/RBirdwatcher/OpenSINT_COREP_SMC2 at c4454fae9961686085f1bc4988bde0a777217051.",
+    "Headers converted as recorded in the FINREP modules' BIRD_6_8_HEADER_MIGRATION.json: cube gains DI_EXPORT; cube_structure_item drops IS_IDENTIFIER and VARIABLE_SET_ID; table_cell drops CELL_IS_EXCLUDED (empty in the source); cube_structure_item_to_header CUBE_STRUCTURE_ITEM_CODE becomes CUBE_STRUCTURE_ITEM_ID (legacy DPM code retained) with SUBDOMAIN_ID blank; mapping_definition, member_mapping and variable_mapping drop DESCRIPTION and gain VALID_FROM/VALID_TO; member_mapping_item drops MEMBER_HIERARCHY and gains MAINTENANCE_AGENCY_ID; variable_mapping_item gains MAINTENANCE_AGENCY_ID; framework gains REPORTING_POPULATION, OTHER_LINKS, ORDER_NUMBER and FRAMEWORK_STATUS; maintenance_agency gains DELETED; cube_to_table drops ID. Columns are written in the module order.",
+    "Technical ID columns are blank, as in the C91 modules; the source IDs collide with rows of other modules.",
+    "Variables whose source domain is String or Date use the module BIRD domains STRNG and DT.",
+    "Republished as v0.9.8: module version and dependency tags become v0.9.8.",
+    "Republished on FreeBIRDHub as v0.9.8 from BIRD-Software-Solutions freebird.reference-definitions.c07 v0.9.8 (1525286c57114fb18cfea00b31813a0d63a1e42a): content unchanged; release repository URLs point at FreeBIRDHub and every dependency is pinned to its FreeBIRDHub v0.9.8 commit.",
+    "Republished as v0.9.9 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.9 commit. v0.9.9 turns round the item links that put the output item in SOURCE: every cube_structure_item_link now runs from an item of its cube link's source cube (SOURCE) to an item of its destination cube (DESTINATION), the cube link's own data-flow direction.",
+    "Republished as v0.9.10 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.10 commit. v0.9.10 stores each routine's Python in ROUTINE.ALGORITHM, as for a logical transformation rule, and its readable label in DESCRIPTION.",
+    "Republished as v0.9.11 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.11 commit. v0.9.11 types every logical transformation rule GEN, as the ECB does for a rule that generates a cube; BirdBench reads what a rule does from its ALGORITHM.",
+    "Republished as v0.9.12 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.12 commit. v0.9.12 removes the report-wide union helpers from FINREP and COREP: their cells filter each product table directly, so nothing read the union.",
+    "Republished as v0.9.13 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.13 commit. v0.9.13 types every routine GEN or DER, the ECB's types for the step a routine serves, instead of HELPER or VALUE, which said how BIRD-EX ran it.",
+    "Republished as v0.9.14 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.14 commit. v0.9.14 names F 04.01 and F 05.01 as the ECB's BIRD export does: template cube F_04.01_OL, data point cubes by their place in the template (F_04.01_R0060_C0010_OL), items <cube>__<variable>, links <destination>__<source>__<slice>, and the ECB's table, header and cell ids.",
+    "Republished as v0.9.15 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.15 commit. v0.9.15 gives every input layer cube the id the ECB's BIRD export gives it, with the _EIL suffix (INSTRMNT_RL_EIL), and its structure items <cube>__<code> (INSTRMNT_RL_EIL__GRSS_CRRYNG_AMNT); the cube links, item links, rules and routines that name them follow. Python names the Django model (INSTRMNT_RL) and is unchanged.",
+    "Republished as v0.9.26 (2026-12-15): MAINTENANCE_AGENCY_ID is FREEBIRD on every row of domain.csv, framework.csv, member.csv, variable.csv (186 rows changed). maintenance_agency.csv defines FREEBIRD. Payload checksums follow the files. 2 changed modules it depends on are pinned to their v0.9.26 commits. Every other dependency is unchanged. v0.9.26 sets MAINTENANCE_AGENCY_ID on every row: EBA in the non-reference modules (freebird.non-reference-definitions.finrep, freebird.non-reference-definition-extensions.finrep), FREEBIRD in every other module. maintenance_agency.csv defines FREEBIRD where a module that is not non-reference has the file and drops the agencies no row names any more (BIRD, ECB, ECB6, REF, LOCAL_C07_AUTHOR, LOCAL_C91_AUTHOR, LOCAL_C91_SOURCE); USER stays for content authored in SMCubes Studio. Only that column changes; ids, cells and figures are unchanged.",
+    "Republished as v1.0.0 (2026-12-22): Content unchanged. 2 dependencies are pinned to their v1.0.0 commits. v1.0.0 publishes every module in the dependency closure of freebird.report-release.corep_finrep and freebird.workspace.finrep-all at one version. The 8 shared base modules the two roots held at different releases (v0.9.26 and v0.9.15) are unified on the v0.9.26 state, and the finrep-all modules take its MAINTENANCE_AGENCY_ID convention so that no row names an agency the shared definitions no longer define. No identifier, cell or figure changes.",
+    "Republished as v1.2.1 (2026-12-23). v1.2.1 publishes every active FreeBIRDHub module at one version, each pinning its dependencies to their v1.2.1 commits, and adds the Apache License 2.0 to every repository as LICENSE. Content changes: the copyright and EPL-2.0 header comment is removed from the 51 Python files of freebird.generated-python.derivations and from the short-position derivation in freebird.manual-derivation-extensions.finrep and its copy in freebird.manual-derivation-extensions.f-04-01-f-05-01; and freebird.transformations.f-05-01 drops F 05.01's two TYP_INSTRMNT_147 stub rules on TYP_FNNCL_ASST_INSTRMNT_ANNX_V with their 2 cube links, 8 cube structure item links and 8 value routines. No other artefact changes."
+  ],
+  "module_id": "freebird.reference-definitions.c07",
+  "origin_repository_source": {
+    "commit": "c4454fae9961686085f1bc4988bde0a777217051",
+    "path": "artefacts",
+    "repository_url": "https://github.com/RBirdwatcher/OpenSINT_COREP_SMC2"
+  },
+  "payload_sha256": {
+    "artefacts/smcubes_artefacts/variable.csv": "220cd2896227b243d7ea21daf097c1544b7d8acb353c5649054de20b1af4762c",
+    "artefacts/smcubes_artefacts/member.csv": "314d0d5433d7429c14a369b8ef8cf7c2031ad85bbc32dfadc5ec865a2c8dc1a9",
+    "artefacts/smcubes_artefacts/domain.csv": "2eda1108bc76d81200572d66ebe592eb4c4023e7cda54c9851c5c8ee4bdd76ba",
+    "artefacts/smcubes_artefacts/framework.csv": "4a89ac2af0a67f2bcffca6bef1691a50b612354b932549ade780198e30a78276",
+    "artefacts/smcubes_artefacts/maintenance_agency.csv": "185ae5d293c2617523d10229b1ff6753bf8a89231ed077d3d279f62627246014"
+  },
+  "publication_release": "v1.2.1",
+  "schema_version": 1,
+  "selection": "C 07.00.a equity exposures: reference cube, its datapoint cubes and the seven input cubes, plus every variable, member, domain, subdomain, enumeration, mapping and framework they reference that no v0.9.6 module provides."
+}
